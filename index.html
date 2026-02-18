@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hidden Gems of India</title>
+
+<style>
+
+/* Body */
+body{
+    font-family: Arial;
+    background:#f2f2f2;
+    text-align:center;
+}
+
+/* Heading */
+h1{
+    color:darkgreen;
+}
+
+/* Buttons */
+button{
+    padding:10px 20px;
+    margin:10px;
+    background:green;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkgreen;
+}
+
+/* Section Box */
+.content{
+    background:white;
+    width:80%;
+    margin:auto;
+    padding:20px;
+    border-radius:10px;
+    display:none;
+}
+
+/* Place Box */
+.place{
+    border:1px solid gray;
+    height:350px;
+    margin:20px;
+    padding:15px;
+    text-align:left;
+}
+
+/* Images */
+.place img{
+    width:220px;
+    height:150px;
+    margin:10px;
+    border-radius:8px;
+}
+
+/* Float */
+.left{
+    float:left;
+}
+
+.right{
+    float:right;
+}
+
+/* Clear */
+.clear{
+    clear:both;
+}
+
+/* Links */
+a{
+    color:blue;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+/* Form */
+input, textarea{
+    width:80%;
+    padding:8px;
+    margin:5px;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body style="background-color: aqua;">
+
+<h1>Hidden Gems In Sambhajinagar</h1>
+
+<!-- Buttons -->
+<button onclick="showAbout()">About</button>
+<button onclick="showPlaces()">Hidden Places</button>
+<button onclick="showForm()">Rescue Form</button>
+
+
+<!-- ABOUT -->
+<div style="background-color: antiquewhite;" id="about" class="content">
+
+<h2>About This Project</h2>
+
+<p>
+This project is about hidden and historical places in India that are not well known.
+Many of these places need care and protection.
+We should save them for future generations.
+</p>
+
+<p>
+In Sambhajinagar, there are places like Ajanta Caves, Ellora Caves,
+Bibi Ka Maqbara, and Daulatabad Fort.
+This website helps people know about such places.
+</p>
+
+</div>
+
+
+<!-- PLACES -->
+<div style="background-color: rgb(243, 237, 169);" id="places" class="content">
+
+<h2>Hidden Historical Places</h2>
+
+
+<!-- BIBI KA MAQBARA -->
+<div class="place" id="bibi">
+
+<img src="bibi-ka-maqbara.jpg"
+class="left">
+
+<h3>Bibi Ka Maqbara</h3>
+
+<p>
+Bibi Ka Maqbara is a famous monument in Sambhajinagar.
+It was built in memory of Aurangzeb's wife.
+It is also called the Mini Taj Mahal.
+</p>
+
+<p><b>How to Reach:</b> By bus, auto, or taxi from city center.</p>
+
+<p>
+<a href="https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara" target="_blank">
+Read on Wikipedia
+</a>
+</p>
+
+<iframe width="250" height="120"
+src="https://www.google.com/maps?q=bibi%20ka%20maqbara&output=embed">
+</iframe>
+
+<div class="clear"></div>
+
+</div>
+
+
+<!-- DAULATABAD FORT -->
+<div class="place" id="daulatabad">
+
+<img src="daulatabad_fort.jpg"
+class="right">
+
+<h3>Daulatabad Fort</h3>
+
+<p>
+Daulatabad Fort is a strong historical fort.
+It was used for protection in ancient times.
+It is built on a high hill.
+</p>
+
+<p><b>How to Reach:</b> 15 km from Sambhajinagar by bus or taxi.</p>
+
+<p>
+<a href="https://en.wikipedia.org/wiki/Daulatabad_Fort" target="_blank">
+Read on Wikipedia
+</a>
+</p>
+
+<iframe width="250" height="120"
+src="https://www.google.com/maps?q=daulatabad%20fort&output=embed">
+</iframe>
+
+<div class="clear"></div>
+
+</div>
+
+
+<!-- VERUL TEMPLES -->
+<div class="place" id="verul">
+
+<img src="Grishneshwar_temple.jpg"
+class="left">
+
+<h3>Verul (Ellora) Temples</h3>
+
+<p>
+Verul temples are also called Ellora Caves.
+They show Hindu, Buddhist, and Jain culture.
+Kailasa temple is very famous here.
+</p>
+
+<p><b>How to Reach:</b> Bus from Sambhajinagar (30 km).</p>
+
+<p>
+<a href="https://en.wikipedia.org/wiki/Ellora_Caves" target="_blank">
+Read on Wikipedia
+</a>
+</p>
+
+<iframe width="250" height="120"
+src="https://www.google.com/maps?q=ellora%20caves&output=embed">
+</iframe>
+
+<div class="clear"></div>
+
+</div>
+
+
+<!-- AJANTA CAVES -->
+<div class="place" id="ajanta">
+
+<img src="ajanta-caves.jpg"
+class="right">
+
+<h3>Ajanta Caves</h3>
+
+<p>
+Ajanta Caves are famous for paintings and sculptures.
+They show the life of Buddha.
+They are UNESCO World Heritage sites.
+</p>
+
+<p><b>How to Reach:</b> Bus from Sambhajinagar (100 km).</p>
+
+<p>
+<a href="https://en.wikipedia.org/wiki/Ajanta_Caves" target="_blank">
+Read on Wikipedia
+</a>
+</p>
+
+<iframe width="250" height="120"
+src="https://www.google.com/maps?q=ajanta%20caves&output=embed">
+</iframe>
+
+<div class="clear"></div>
+
+</div>
+
+
+<!-- VERUL CAVES -->
+<div class="place" id="verulcaves">
+
+<img src="verul_caves.jpg"
+class="left">
+
+<h3>Verul Caves</h3>
+
+<p>
+Verul Caves are ancient rock-cut caves.
+They are important for Indian history and art.
+Tourists visit them from all over the world.
+</p>
+
+<p><b>How to Reach:</b> Near Ellora, by road.</p>
+
+<p>
+<a href="https://en.wikipedia.org/wiki/Ellora_Caves" target="_blank">
+Read on Wikipedia
+</a>
+</p>
+
+<iframe width="250" height="120"
+src="https://www.google.com/maps?q=verul%20caves&output=embed">
+</iframe>
+
+<div class="clear"></div>
+
+</div>
+
+</div>
+
+
+<!-- FORM -->
+<div id="form" class="content">
+
+<h2>Rescue a Hidden Place</h2>
+
+<form>
+
+<label>Your Name:</label>
+<input type="text">
+
+<label>Place Location:</label>
+<input type="text">
+
+<label>Support Needed:</label>
+<textarea></textarea>
+
+<br><br>
+
+<input type="submit" value="Submit">
+
+</form>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script>
+
+function hideAll(){
+
+document.getElementById("about").style.display="none";
+document.getElementById("places").style.display="none";
+document.getElementById("form").style.display="none";
+
+}
+
+function showAbout(){
+hideAll();
+document.getElementById("about").style.display="block";
+}
+
+function showPlaces(){
+hideAll();
+document.getElementById("places").style.display="block";
+}
+
+function showForm(){
+hideAll();
+document.getElementById("form").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
